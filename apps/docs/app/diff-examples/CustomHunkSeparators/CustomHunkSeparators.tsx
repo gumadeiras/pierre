@@ -212,7 +212,7 @@ export function CustomHunkSeparators({
 
     return () => {
       instance.cleanUp();
-      container.innerHTML = '';
+      container.textContent = '';
     };
   }, [
     hunkSeparators,
